@@ -1,0 +1,42 @@
+{
+ "01-subscription": {
+  "A": "skill",
+  "B": "baseline"
+ },
+ "02-location": {
+  "A": "baseline",
+  "B": "skill"
+ },
+ "03-phone": {
+  "A": "skill",
+  "B": "baseline"
+ },
+ "04-assurance": {
+  "A": "skill",
+  "B": "baseline"
+ },
+ "05-credit": {
+  "A": "baseline",
+  "B": "skill"
+ },
+ "06-achat": {
+  "A": "baseline",
+  "B": "skill"
+ },
+ "07-services": {
+  "A": "baseline",
+  "B": "skill"
+ },
+ "08-commercial": {
+  "A": "baseline",
+  "B": "skill"
+ },
+ "09-terms-of-sale": {
+  "A": "baseline",
+  "B": "skill"
+ },
+ "10-ambigu": {
+  "A": "skill",
+  "B": "baseline"
+ }
+}

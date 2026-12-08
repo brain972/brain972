@@ -21,6 +21,20 @@
 
 > Brain972 Fine Print helps you understand a contract. It is **not legal advice** and does **not replace a lawyer**. It can never certify that a contract is safe.
 
+## Install in 2 minutes
+
+Pick your assistant. If unsure, use **Copy and paste**: it needs no installation.
+
+| Your assistant | What to do | Verified by us? |
+|---|---|---|
+| **Any chat assistant** (ChatGPT, Claude, Gemini, others) | Open [the website](https://brain972.onrender.com/fine-print/), press **Copy the instructions**, paste them in a new chat, then send your contract (text, PDF or photo). | ✅ with a Claude model on 3 contracts. ⚠️ **Not tested on ChatGPT or Gemini.** |
+| **Claude** (claude.ai and desktop app) | Download [the ZIP](https://brain972.onrender.com/downloads/brain972-fine-print.zip) without unzipping it. Turn on *code execution* (Settings, Capabilities), then go to *Customize, Skills* and upload the ZIP ([Anthropic's instructions](https://support.claude.com/en/articles/12512198-use-custom-skills)). | ✅ ZIP structure checked against Anthropic's documented layout. ⚠️ **We did not run the upload in the Claude app.** |
+| **Claude Code** | Copy the folder `skills/brain972-fine-print/` to `~/.claude/skills/brain972-fine-print/`. | ⚠️ Documented path, not run by us. |
+| **Codex, Cursor, VS Code with GitHub Copilot** | Copy the same folder to the skills folder of that tool ([paths](docs/INSTALL.md)). | ⚠️ Documented by vendors, not run by us. |
+| **ChatGPT, Gemini** | Use *Copy and paste* above. We found no documented way to upload a standalone skill in their chat apps, so we do not claim native installation there. | ⚠️ Not tested. |
+
+What we did test: a Claude model reading the skill folder on 10 fictional contracts (two rounds), the copy-paste text on 3 contracts, a text PDF and a photo-like image. Details: [docs/TEST-RESULTS.md](docs/TEST-RESULTS.md). Step-by-step guides: [English](docs/INSTALL.md) · [Français](docs/fr/installation.md).
+
 ## What it does
 
 For every contract you share, the assistant is instructed to:
