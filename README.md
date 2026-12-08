@@ -110,7 +110,7 @@ See [tests/README.md](tests/README.md) for how to re-run the comparison with you
 
 ## Privacy
 
-The skill is plain text instructions. It runs inside your own assistant, so what you share with the assistant is governed by that assistant's own privacy policy. The Brain972 website has no sign-up, no API key, no analytics and no upload: the demo is a pre-written example, not a live AI.
+The skill is plain text instructions. It runs inside your own assistant, so what you share with the assistant is governed by that assistant's own privacy policy. The Brain972 website has no sign-up, no API key, no analytics and no upload: the demo is a pre-written example, not a live AI. The only thing the site remembers is your language choice, kept in your own browser and never sent to us.
 
 ## Philosophy
 

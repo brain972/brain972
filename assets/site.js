@@ -6,7 +6,7 @@ var FR={
 "home.cta1":"Voir nos Skills","home.sk.h":"Skills","home.s1.cta":"Découvrir Fine Print","home.s1.dl":"Télécharger (ZIP)","home.free":"Gratuit, open source (MIT), sans inscription.",
 "home.s1.h":"Brain972 Fine Print","home.s1.p":"Un Skill gratuit qui aide un assistant IA à expliquer un contrat et ses petites lignes en langage courant, avec la citation exacte de chaque clause et trois niveaux d'attention : vert, orange, rouge.",
 "home.s2.h":"Notre principe","home.s2.p":"Don't sell AI. Solve problems. On ne construit que ce qui règle un vrai problème, on dit ce qui a été testé et ce qui ne l'a pas été.",
-"home.s3.h":"Respect de votre vie privée","home.s3.p":"Pas d'inscription, pas de clé d'API, pas de mesure d'audience, aucun contrat collecté. Le site ne reçoit rien de ce que vous lisez ou copiez.",
+"home.s3.h":"Respect de votre vie privée","home.s3.p":"Pas d'inscription, pas de clé d'API, pas de mesure d'audience, aucun contrat collecté. Le site ne reçoit rien de ce que vous lisez ou copiez. Votre choix de langue reste uniquement dans votre navigateur.",
 "fp.eyebrow":"Skill gratuit et open source","fp.h1":"Comprenez ce que vous signez. <em>Avant de signer.</em>","fp.lead":"Donnez un contrat à votre assistant IA (texte, PDF ou photo si votre assistant les accepte). Il l'explique en langage courant, cite chaque clause mot pour mot et vous prépare les questions à poser.",
 "fp.dl":"Télécharger le Skill (ZIP)","fp.copy":"Copier les instructions","fp.gh":"Voir sur GitHub","fp.copied":"Instructions copiées ! Collez-les dans votre assistant.","fp.copyfail":"Copie impossible ici : ouvrez le fichier et copiez-le à la main.",
 "fp.disc":"Brain972 Fine Print aide à comprendre un contrat. Ce n'est pas un conseil juridique et cela ne remplace pas un avocat. Il ne peut jamais garantir qu'un contrat est sans risque.",
@@ -24,7 +24,11 @@ var FR={
 "fp.test.h":"Ce qui a été testé, et ce qui ne l'a pas été","fp.test.p":"10 contrats fictifs, avec et sans le Skill, notés en aveugle. Un bon assistant trouve déjà presque tous les pièges sans le Skill. Le Skill apporte surtout des citations exactes, l'échelle à trois niveaux et l'absence d'affirmations juridiques sans source ; il rend les réponses plus longues. ChatGPT, Gemini et l'installation via chaque application n'ont pas été testés par nous.","fp.test.link":"Résultats détaillés et limites",
 "fp.star":"Ce projet vous a aidé ? Le meilleur soutien est gratuit : mettez une étoile au dépôt GitHub.","fp.star.btn":"Mettre une étoile",
 "contact":"Contact","footer.free":"Gratuit. Open source (MIT). Aucune inscription, aucune collecte de données.","footer.sig":"Don't follow the herd. Think differently."};
-var lang=(/[?&]lang=(fr|en)/.exec(location.search)||[])[1]||((navigator.language||"en").slice(0,2)==="fr"?"fr":"en");
+var KEY="b972-lang",stored=null,asked=(/[?&]lang=(fr|en)/.exec(location.search)||[])[1];
+try{stored=localStorage.getItem(KEY);}catch(e){}
+function remember(l){try{localStorage.setItem(KEY,l);}catch(e){}}
+if(asked)remember(asked);
+var lang=asked||((stored==="fr"||stored==="en")?stored:"")||((navigator.language||"en").slice(0,2)==="fr"?"fr":"en");
 var EN={};
 function apply(l){
  document.documentElement.lang=l;
@@ -92,7 +96,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;
 document.addEventListener("click",function(e){
  var b=e.target.closest&&e.target.closest("[data-copy]");if(b){copyPrompt(b);return;}
  var c=e.target.closest&&e.target.closest(".clause");if(c){sel=+c.getAttribute("data-i");window.renderDemo();var nb=document.querySelector('.clause[data-i="'+sel+'"]');if(nb)nb.focus();return;}
- if(e.target.id==="lang"){apply(lang==="fr"?"en":"fr");}
+ if(e.target.id==="lang"){var nl=lang==="fr"?"en":"fr";apply(nl);remember(nl);}
 });
 function logoAnim(){
  var st=document.querySelector(".logo-stage"),v=st&&st.querySelector("video");if(!v)return;

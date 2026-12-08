@@ -68,7 +68,7 @@ Nous n'annonçons que ce que nous avons vérifié (preuves dans [resultats-des-t
 
 ## Confidentialité
 
-Le Skill est un simple texte d'instructions : il s'exécute dans **votre** assistant, dont la politique de confidentialité s'applique. Le site Brain972 ne demande aucune inscription, n'utilise aucune clé d'API, ne collecte aucun contrat et n'a aucun outil de mesure d'audience. Sa démonstration est un exemple écrit à l'avance, pas une analyse en direct.
+Le Skill est un simple texte d'instructions : il s'exécute dans **votre** assistant, dont la politique de confidentialité s'applique. Le site Brain972 ne demande aucune inscription, n'utilise aucune clé d'API, ne collecte aucun contrat et n'a aucun outil de mesure d'audience. Sa démonstration est un exemple écrit à l'avance, pas une analyse en direct. La seule chose que le site retient est votre choix de langue, conservé dans votre navigateur et jamais envoyé.
 
 ## Philosophie
 
