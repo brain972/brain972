@@ -12,7 +12,7 @@
   <a href="https://brain972.onrender.com/downloads/brain972-fine-print.zip">Download (ZIP)</a> ·
   <a href="docs/INSTALL.md">Install guide</a> ·
   <a href="docs/fr/README.fr.md">Documentation française</a> ·
-  <a href="docs/TEST-RESULTS.md">Test results</a>
+  <a href="docs/TEST-RESULTS.md">Test results</a> (<a href="docs/fr/resultats-des-tests.md">FR</a>)
 </p>
 
 ---

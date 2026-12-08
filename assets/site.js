@@ -1,9 +1,9 @@
 (function(){
 "use strict";
 var FR={
-"nav.home":"Accueil","nav.fp":"Fine Print","nav.gh":"GitHub","nav.contact":"Contact","skip":"Aller au contenu",
-"home.eyebrow":"Brain972","home.h1":"Ne suivez pas le troupeau. <em>Pensez autrement.</em>","home.lead":"Nous ne vendons pas de l'IA. Nous résolvons des problèmes. Premier outil : comprendre un contrat avant de le signer.",
-"home.cta1":"Découvrir Fine Print","home.cta2":"Télécharger gratuitement","home.free":"Gratuit, open source (MIT), sans inscription.",
+"nav.home":"Accueil","nav.skills":"Skills","nav.gh":"GitHub","nav.contact":"Contact","skip":"Aller au contenu",
+"home.eyebrow":"Brain972","home.h1":"Ne suivez pas le troupeau. <em>Pensez autrement.</em>","home.lead":"Nous ne vendons pas de l'IA. Nous résolvons des problèmes.",
+"home.cta1":"Voir nos Skills","home.sk.h":"Skills","home.s1.cta":"Découvrir Fine Print","home.s1.dl":"Télécharger (ZIP)","home.free":"Gratuit, open source (MIT), sans inscription.",
 "home.s1.h":"Brain972 Fine Print","home.s1.p":"Un Skill gratuit qui aide un assistant IA à expliquer un contrat et ses petites lignes en langage courant, avec la citation exacte de chaque clause et trois niveaux d'attention : vert, orange, rouge.",
 "home.s2.h":"Notre principe","home.s2.p":"Don't sell AI. Solve problems. On ne construit que ce qui règle un vrai problème, on dit ce qui a été testé et ce qui ne l'a pas été.",
 "home.s3.h":"Respect de votre vie privée","home.s3.p":"Pas d'inscription, pas de clé d'API, pas de mesure d'audience, aucun contrat collecté. Le site ne reçoit rien de ce que vous lisez ou copiez.",
@@ -19,8 +19,8 @@ var FR={
 "fp.how.h":"Comment l'utiliser","fp.how.1h":"1. Copier-coller","fp.how.1p":"Le plus simple. Cliquez sur « Copier les instructions », collez-les dans ChatGPT, Claude, Gemini ou autre, puis envoyez votre contrat.","fp.how.2h":"2. Télécharger le ZIP","fp.how.2p":"Pour les applications qui acceptent un Skill au format ZIP.","fp.how.3h":"3. Installer le dossier","fp.how.3p":"Pour les assistants qui gèrent les Agent Skills (Claude Code, Codex, Cursor…). Voir le guide.",
 "fp.guide":"Guide d'installation complet",
 "fp.levels.h":"Trois niveaux d'attention","fp.green":"VERT : aucun point préoccupant identifié dans la clause examinée (jamais « sans risque »).","fp.orange":"ORANGE : point nécessitant une attention particulière.","fp.red":"ROUGE : risque important à examiner avant de signer.",
-"fp.demo.h":"Démonstration interactive","fp.demo.flag":"DÉMONSTRATION","fp.demo.note":"Ceci est un exemple écrit à l'avance sur un contrat fictif, pas une analyse en direct : aucune IA n'est connectée à cette page et rien de ce que vous faites ici n'est envoyé. Les textes viennent d'une vraie exécution du Skill par un modèle Claude, raccourcie. Exemple en anglais.",
-"fp.demo.pick":"Cliquez sur une clause du contrat fictif pour voir comment le Skill la présente.","fp.demo.contract":"CONTRAT FICTIF — StreamNova Premium","fp.demo.exact":"Mots exacts du contrat","fp.demo.what":"Ce que dit et signifie la clause","fp.demo.you":"Pour vous","fp.demo.neg":"Formulation à négocier",
+"fp.demo.h":"Démonstration interactive","fp.demo.flag":"DÉMONSTRATION","fp.demo.note":"Ceci est un exemple écrit à l'avance sur un contrat fictif, pas une analyse en direct : aucune IA n'est connectée à cette page et rien de ce que vous faites ici n'est envoyé. Les textes viennent d'une vraie exécution du Skill par un modèle Claude, raccourcie. Exemple en français, sur un bon de commande de canapé fictif.",
+"fp.demo.pick":"Cliquez sur une clause du contrat fictif pour voir comment le Skill la présente.","fp.demo.contract":"CONTRAT FICTIF — Canapé « Exemple Confort »","fp.demo.exact":"Mots exacts du contrat","fp.demo.what":"Ce que dit et signifie la clause","fp.demo.you":"Pour vous","fp.demo.neg":"Formulation à négocier",
 "fp.test.h":"Ce qui a été testé, et ce qui ne l'a pas été","fp.test.p":"10 contrats fictifs, avec et sans le Skill, notés en aveugle. Un bon assistant trouve déjà presque tous les pièges sans le Skill. Le Skill apporte surtout des citations exactes, l'échelle à trois niveaux et l'absence d'affirmations juridiques sans source ; il rend les réponses plus longues. ChatGPT, Gemini et l'installation via chaque application n'ont pas été testés par nous.","fp.test.link":"Résultats détaillés et limites",
 "fp.star":"Ce projet vous a aidé ? Le meilleur soutien est gratuit : mettez une étoile au dépôt GitHub.","fp.star.btn":"Mettre une étoile",
 "contact":"Contact","footer.free":"Gratuit. Open source (MIT). Aucune inscription, aucune collecte de données.","footer.sig":"Don't follow the herd. Think differently."};
@@ -33,6 +33,9 @@ function apply(l){
   if(!(k in EN))EN[k]=nodes[i].innerHTML;
   nodes[i].innerHTML=(l==="fr"&&FR[k])?FR[k]:EN[k];}
  var b=document.getElementById("lang");if(b){b.textContent=l==="fr"?"EN":"FR";b.setAttribute("aria-label",l==="fr"?"Switch to English":"Passer en français");}
+ var lk=document.querySelectorAll("[data-href-fr]");
+ for(var m=0;m<lk.length;m++){if(!lk[m].hasAttribute("data-href-en"))lk[m].setAttribute("data-href-en",lk[m].getAttribute("href"));lk[m].setAttribute("href",lk[m].getAttribute(l==="fr"?"data-href-fr":"data-href-en"));}
+ if(l!==lang)sel=0;
  lang=l;
  if(window.renderDemo)window.renderDemo();
 }
@@ -67,8 +70,9 @@ function copyPrompt(btn){
 function preload(){var b=document.querySelector("[data-copy]");if(b)getText(b.getAttribute("data-src")).catch(function(){});}
 var sel=0;
 window.renderDemo=function(){
- var D=window.BRAIN972_DEMO,list=document.getElementById("clauses"),panel=document.getElementById("panel");
+ var D=(lang==="fr"&&window.BRAIN972_DEMO_FR)?window.BRAIN972_DEMO_FR:window.BRAIN972_DEMO,list=document.getElementById("clauses"),panel=document.getElementById("panel");
  if(!D||!list)return;
+ if(sel>=D.length)sel=0;
  var LV={red:["RED","ROUGE"],orange:["ORANGE","ORANGE"],green:["GREEN","VERT"]};
  var i=lang==="fr"?1:0,h="";
  D.forEach(function(c,idx){

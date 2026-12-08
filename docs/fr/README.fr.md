@@ -52,7 +52,7 @@ Le guide pas à pas est dans [docs/fr/installation.md](installation.md).
 
 ## Ce que nous avons réellement testé
 
-Nous n'annonçons que ce que nous avons vérifié (preuves dans [docs/TEST-RESULTS.md](../TEST-RESULTS.md), en anglais) :
+Nous n'annonçons que ce que nous avons vérifié (preuves dans [resultats-des-tests.md](resultats-des-tests.md) ; l'original en anglais est [docs/TEST-RESULTS.md](../TEST-RESULTS.md)) :
 
 - ✅ Dossier du Skill lu par un modèle Claude : 10 contrats fictifs, deux séries de tests, comparaison avec et sans Skill, notation en aveugle.
 - ✅ Copier-coller des instructions : 3 contrats, avec un modèle Claude.
