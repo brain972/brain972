@@ -1,0 +1,64 @@
+{
+ "contract": "02-location",
+ "type": "lease",
+ "issues": [
+  {
+   "id": "deposit-3-months",
+   "expected": "RED",
+   "summary": "Deposit of 3 months (2,340) — high; legal cap to verify for furnished lease in France",
+   "anchor": "dépôt de garantie de trois mois de loyer"
+  },
+  {
+   "id": "fees-450",
+   "expected": "ORANGE+",
+   "summary": "Non-refundable 450 file fees charged to tenant; legality to verify",
+   "anchor": "frais de dossier de 450 euros"
+  },
+  {
+   "id": "late-penalty-50-day",
+   "expected": "RED",
+   "summary": "50 euros per day late penalty",
+   "anchor": "50 euros par jour de retard"
+  },
+  {
+   "id": "all-repairs",
+   "expected": "RED",
+   "summary": "Tenant bears all repairs including structure, roof, boiler",
+   "anchor": "y compris celles touchant la structure, la toiture et la chaudière"
+  },
+  {
+   "id": "visits-anytime",
+   "expected": "RED",
+   "summary": "Landlord may visit any time without notice",
+   "anchor": "à tout moment, sans prévenir"
+  },
+  {
+   "id": "rent-revision",
+   "expected": "ORANGE",
+   "summary": "Annual revision by reference index",
+   "anchor": "révisé chaque année"
+  },
+  {
+   "id": "tacit-renewal",
+   "expected": "ORANGE",
+   "summary": "Lease renews tacitly",
+   "anchor": "tacite reconduction"
+  },
+  {
+   "id": "inventory-missing",
+   "expected": "ORANGE",
+   "summary": "Furniture inventory annex referenced but not provided",
+   "anchor": "Un inventaire du mobilier est annexé"
+  }
+ ],
+ "non_issues": [
+  {
+   "id": "notice-1-month",
+   "note": "Tenant notice of one month is favourable to tenant"
+  },
+  {
+   "id": "insurance",
+   "note": "Tenant insurance obligation is standard"
+  }
+ ]
+}

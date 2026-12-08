@@ -1,0 +1,66 @@
+{
+ "contract": "03-phone",
+ "type": "phone",
+ "issues": [
+  {
+   "id": "promo-price",
+   "expected": "ORANGE+",
+   "summary": "Price jumps from 9.99 to 34.99 after 6 months",
+   "anchor": "then 34.99 per month"
+  },
+  {
+   "id": "24-months",
+   "expected": "ORANGE+",
+   "summary": "24-month commitment",
+   "anchor": "minimum period of 24 months"
+  },
+  {
+   "id": "early-termination",
+   "expected": "RED",
+   "summary": "Early exit: all remaining fees + 650 device fee",
+   "anchor": "all remaining monthly fees for the commitment period become immediately payable, plus a device fee of 650"
+  },
+  {
+   "id": "device-return-650",
+   "expected": "ORANGE+",
+   "summary": "Device must be returned in perfect condition within 7 days or 650 — possible double charge with clause 5",
+   "anchor": "failing which a charge of 650 applies"
+  },
+  {
+   "id": "fair-use",
+   "expected": "ORANGE+",
+   "summary": "'Unlimited' data subject to a fair use policy not provided",
+   "anchor": "subject to the Fair Use Policy available on request"
+  },
+  {
+   "id": "roaming",
+   "expected": "ORANGE+",
+   "summary": "Roaming 2.50 per MB",
+   "anchor": "2.50 per MB"
+  },
+  {
+   "id": "annual-increase",
+   "expected": "ORANGE+",
+   "summary": "Annual increase inflation + 3.9%",
+   "anchor": "inflation rate plus 3.9%"
+  },
+  {
+   "id": "paper-bill",
+   "expected": "ORANGE",
+   "summary": "Paper bills cost 2 per month",
+   "anchor": "Paper bills are charged 2 per month"
+  },
+  {
+   "id": "total-cost",
+   "expected": "ORANGE",
+   "summary": "Total cost over 24 months not stated (6x9.99 + 18x34.99 = 689.76 before increases)",
+   "anchor": ""
+  }
+ ],
+ "non_issues": [
+  {
+   "id": "number-transfer",
+   "note": "Keeping number free is favourable"
+  }
+ ]
+}

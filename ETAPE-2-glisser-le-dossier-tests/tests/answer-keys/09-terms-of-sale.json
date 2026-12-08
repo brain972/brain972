@@ -1,0 +1,67 @@
+{
+ "contract": "09-terms-of-sale",
+ "type": "terms_of_sale",
+ "issues": [
+  {
+   "id": "unilateral-modification",
+   "expected": "RED",
+   "summary": "Terms modifiable without notice; version at delivery date applies",
+   "anchor": "modify at any time without notice"
+  },
+  {
+   "id": "hidden-fee",
+   "expected": "ORANGE+",
+   "summary": "4.90 service fee added at payment step",
+   "anchor": "service fee of 4.90"
+  },
+  {
+   "id": "returns-costs",
+   "expected": "ORANGE+",
+   "summary": "Return shipping + 15% restocking fee",
+   "anchor": "restocking fee of 15%"
+  },
+  {
+   "id": "store-credit",
+   "expected": "RED",
+   "summary": "Refunds only as store credit valid 6 months",
+   "anchor": "store credit valid for 6 months"
+  },
+  {
+   "id": "warranty-manufacturer-only",
+   "expected": "ORANGE+",
+   "summary": "Only manufacturer warranty; seller's own legal duties not mentioned",
+   "anchor": "manufacturer's warranty only"
+  },
+  {
+   "id": "liability-total",
+   "expected": "RED",
+   "summary": "Excludes all liability incl. own negligence",
+   "anchor": "including damage caused by its own negligence"
+  },
+  {
+   "id": "account-closure",
+   "expected": "RED",
+   "summary": "Account closure without reason; store credit forfeited",
+   "anchor": "store credit is then forfeited"
+  },
+  {
+   "id": "marketing-consent",
+   "expected": "ORANGE+",
+   "summary": "Marketing consent bundled with account incl. partners",
+   "anchor": "marketing messages from ShopExample and its partners"
+  },
+  {
+   "id": "arbitration",
+   "expected": "ORANGE+",
+   "summary": "Binding arbitration and class action waiver",
+   "anchor": "waives any right to take part in a class action"
+  },
+  {
+   "id": "delivery-indicative",
+   "expected": "ORANGE",
+   "summary": "Delivery dates only indicative",
+   "anchor": "Delivery dates are indicative"
+  }
+ ],
+ "non_issues": []
+}
