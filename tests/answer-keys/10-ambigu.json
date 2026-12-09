@@ -45,5 +45,17 @@
    "anchor": "décline toute responsabilité en cas de panne"
   }
  ],
- "non_issues": []
+ "non_issues": [],
+ "calcs": [
+  {
+   "id": "monthly-vs-annual",
+   "expected": 228,
+   "note": "19 x 12 = 228 versus the stated annual price of 180 (difference 48)"
+  },
+  {
+   "id": "min-24m",
+   "expected": 456,
+   "note": "24 x 19 = 456 (360 if 2 x 180); the contract contradicts itself"
+  }
+ ]
 }

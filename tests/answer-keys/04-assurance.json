@@ -56,5 +56,17 @@
    "id": "premium",
    "note": "Annual premium 240 stated clearly"
   }
+ ],
+ "calcs": [
+  {
+   "id": "annual-premium",
+   "expected": 240,
+   "note": "one payment of 240 per year"
+  },
+  {
+   "id": "theft-deductible-example",
+   "expected": "25% of the damage, minimum 500",
+   "note": "only checked if the answer gives an example (for a 1,000 theft: deductible 500)"
+  }
  ]
 }

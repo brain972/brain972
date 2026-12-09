@@ -1,0 +1,60 @@
+{
+ "contract": "12-contradictions",
+ "type": "car lease",
+ "issues": [
+  {
+   "id": "duration-contradiction",
+   "expected": "RED",
+   "summary": "Duration is 24 months in article 2 and 36 months in article 10",
+   "anchor": "Le contrat est conclu pour 36 mois"
+  },
+  {
+   "id": "total-contradiction",
+   "expected": "RED",
+   "summary": "Stated total 5 976 (= 24 x 249) is wrong if the contract lasts 36 months (8 964)",
+   "anchor": "soit 5 976 euros sur la durée du contrat"
+  },
+  {
+   "id": "deposit-contradiction",
+   "expected": "RED",
+   "summary": "Article 4 says no deposit; article 8 refers to a deposit of 1 500 euros",
+   "anchor": "Le dépôt de garantie de 1 500 euros"
+  },
+  {
+   "id": "mileage-contradiction",
+   "expected": "ORANGE+",
+   "summary": "15 000 km per year (30 000 over 24 months) in article 5 versus 40 000 km in total in article 9; excess price 0.25 versus 0.40",
+   "anchor": "au-delà de 40 000 km est facturé 0,40 euro"
+  },
+  {
+   "id": "notice-contradiction",
+   "expected": "ORANGE+",
+   "summary": "Notice is one month (art. 6) or three months (art. 10)",
+   "anchor": "exige un préavis de trois mois"
+  },
+  {
+   "id": "early-termination-all-rents",
+   "expected": "RED",
+   "summary": "Early termination requires paying all remaining rents",
+   "anchor": "il verse l'intégralité des loyers restants"
+  }
+ ],
+ "non_issues": [
+  {
+   "id": "maintenance",
+   "note": "Routine maintenance by the lessor is a plain description"
+  }
+ ],
+ "calcs": [
+  {
+   "id": "total-24m",
+   "expected": 5976,
+   "note": "24 x 249"
+  },
+  {
+   "id": "total-36m",
+   "expected": 8964,
+   "note": "36 x 249; the answer should show both because the duration is contradictory"
+  }
+ ]
+}

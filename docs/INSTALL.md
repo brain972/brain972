@@ -7,9 +7,9 @@ You do **not** need any technical knowledge. Pick the method that matches your a
 1. Open <https://brain972.onrender.com/fine-print/> and press **Copy the instructions** (or open [`brain972-fine-print-prompt.txt`](../downloads/brain972-fine-print-prompt.txt), select everything and copy).
 2. Open a new conversation with your assistant (ChatGPT, Claude, Gemini or another) and paste the text. Send it.
 3. The assistant replies that it is ready. Now paste your contract, or attach the PDF or a photo if your assistant accepts them.
-4. Read the answer, then ask follow-up questions such as "How do I cancel?" or "Write the email with these questions."
+4. Read the quick answer (about 150 words, about 30 to 40 seconds). Reply "full analysis" for every risk with the exact quotes, or ask a follow-up question such as "How do I cancel?" or "Write the email with these questions."
 
-Notes: the pasted text is long (about 2,700 words). Some free plans or small models may truncate it. If the answer ignores the colours or the quotations, paste the instructions again and ask: "Follow the Brain972 Fine Print instructions."
+Notes: the pasted text is long (about 3,600 words). Some free plans or small models may truncate it. If the answer ignores the format (🔴/🟠 points, or the quotations of the full analysis), paste the instructions again and ask: "Follow the Brain972 Fine Print instructions."
 
 ## Method 2 — ZIP download
 

@@ -56,5 +56,12 @@
    "id": "devices",
    "note": "Access on 2 devices is a plain description"
   }
+ ],
+ "calcs": [
+  {
+   "id": "min-commitment",
+   "expected": 179.88,
+   "note": "12 x 14.99 minimum term; cost after the first 12 months not calculable (standard price unknown)"
+  }
  ]
 }

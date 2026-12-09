@@ -60,5 +60,17 @@
    "id": "insurance",
    "note": "Tenant insurance obligation is standard"
   }
+ ],
+ "calcs": [
+  {
+   "id": "annual-rent",
+   "expected": 9360,
+   "note": "12 x 780"
+  },
+  {
+   "id": "upfront",
+   "expected": 2790,
+   "note": "deposit 2340 + non-refundable fees 450"
+  }
  ]
 }

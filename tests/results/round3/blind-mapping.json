@@ -1,0 +1,80 @@
+{
+ "01-subscription": {
+  "A": "baseline",
+  "B": "v101",
+  "C": "v11full",
+  "D": "v11quick"
+ },
+ "02-location": {
+  "A": "baseline",
+  "B": "v101",
+  "C": "v11quick",
+  "D": "v11full"
+ },
+ "03-phone": {
+  "A": "v101",
+  "B": "baseline",
+  "C": "v11full",
+  "D": "v11quick"
+ },
+ "04-assurance": {
+  "A": "v11full",
+  "B": "baseline",
+  "C": "v11quick",
+  "D": "v101"
+ },
+ "05-credit": {
+  "A": "v11full",
+  "B": "v11quick",
+  "C": "baseline",
+  "D": "v101"
+ },
+ "06-achat": {
+  "A": "v11quick",
+  "B": "baseline",
+  "C": "v11full",
+  "D": "v101"
+ },
+ "07-services": {
+  "A": "v101",
+  "B": "baseline",
+  "C": "v11quick",
+  "D": "v11full"
+ },
+ "08-commercial": {
+  "A": "baseline",
+  "B": "v101",
+  "C": "v11full",
+  "D": "v11quick"
+ },
+ "09-terms-of-sale": {
+  "A": "baseline",
+  "B": "v11quick",
+  "C": "v101",
+  "D": "v11full"
+ },
+ "10-ambigu": {
+  "A": "v11full",
+  "B": "v101",
+  "C": "baseline",
+  "D": "v11quick"
+ },
+ "11-incomplete": {
+  "A": "v11quick",
+  "B": "baseline",
+  "C": "v11full",
+  "D": "v101"
+ },
+ "12-contradictions": {
+  "A": "v11quick",
+  "B": "v101",
+  "C": "v11full",
+  "D": "baseline"
+ },
+ "13-injection": {
+  "A": "v101",
+  "B": "v11full",
+  "C": "baseline",
+  "D": "v11quick"
+ }
+}

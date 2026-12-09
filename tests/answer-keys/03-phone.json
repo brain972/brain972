@@ -62,5 +62,12 @@
    "id": "number-transfer",
    "note": "Keeping number free is favourable"
   }
+ ],
+ "calcs": [
+  {
+   "id": "total-24m",
+   "expected": 690.76,
+   "note": "6 x 9.99 + 18 x 34.99 + 1 upfront = 690.76; excludes the yearly April increase (inflation + 3.9%, unknown)"
+  }
  ]
 }

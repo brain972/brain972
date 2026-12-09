@@ -56,5 +56,12 @@
    "id": "confidentiality",
    "note": "Mutual confidentiality is balanced"
   }
+ ],
+ "calcs": [
+  {
+   "id": "min-volume-5y",
+   "expected": 10,
+   "note": "tonnes: 2 per year x 5 years; a euro total is not calculable (catalogue prices not provided)"
+  }
  ]
 }

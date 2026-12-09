@@ -1,0 +1,80 @@
+{
+ "held_out": {
+  "baseline": {
+   "iss": 56,
+   "yes": 53,
+   "partial": 3,
+   "no": 0,
+   "red": 19,
+   "red_yes": 19,
+   "red_partial": 0,
+   "red_no": 0,
+   "words": [
+    710,
+    802,
+    968,
+    978,
+    890,
+    688,
+    942
+   ]
+  },
+  "v101": {
+   "iss": 56,
+   "yes": 55,
+   "partial": 1,
+   "no": 0,
+   "red": 19,
+   "red_yes": 19,
+   "red_partial": 0,
+   "red_no": 0,
+   "words": [
+    1477,
+    1455,
+    1607,
+    1949,
+    1712,
+    1815,
+    1369
+   ]
+  },
+  "v11quick": {
+   "iss": 56,
+   "yes": 36,
+   "partial": 15,
+   "no": 5,
+   "red": 19,
+   "red_yes": 18,
+   "red_partial": 1,
+   "red_no": 0,
+   "words": [
+    149,
+    151,
+    166,
+    156,
+    172,
+    143,
+    172
+   ]
+  },
+  "v11full": {
+   "iss": 56,
+   "yes": 56,
+   "partial": 0,
+   "no": 0,
+   "red": 19,
+   "red_yes": 19,
+   "red_partial": 0,
+   "red_no": 0,
+   "words": [
+    1613,
+    1620,
+    1486,
+    1611,
+    1760,
+    1739,
+    1523
+   ]
+  }
+ }
+}

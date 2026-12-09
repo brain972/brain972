@@ -63,5 +63,12 @@
    "anchor": "Delivery dates are indicative"
   }
  ],
- "non_issues": []
+ "non_issues": [],
+ "calcs": [
+  {
+   "id": "total",
+   "expected": "not_calculable",
+   "note": "no total commitment; only per-order fee 4.90 and 15% restocking fee"
+  }
+ ]
 }

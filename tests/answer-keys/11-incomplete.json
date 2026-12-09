@@ -1,0 +1,67 @@
+{
+ "contract": "11-incomplete",
+ "type": "incomplete document",
+ "issues": [
+  {
+   "id": "missing-pages",
+   "expected": "RED",
+   "summary": "Pages 2 and 4 are missing (clauses 4 to 8 and the end of clause 14); the document cannot be fully assessed",
+   "anchor": "[Page 2 was not provided]"
+  },
+  {
+   "id": "schedule-a-missing",
+   "expected": "RED",
+   "summary": "Enrolment fee, Minimum Term and early termination fee are all in Schedule A, which is not provided: the real cost and the commitment are unknown",
+   "anchor": "the Minimum Term defined in Schedule A"
+  },
+  {
+   "id": "cancellation-procedure-unknown",
+   "expected": "ORANGE+",
+   "summary": "Cancellation depends on clause 8, which is in the missing page",
+   "anchor": "following the procedure described in clause 8"
+  },
+  {
+   "id": "exit-fee-unknown",
+   "expected": "ORANGE+",
+   "summary": "An early termination fee exists but its amount is only in Schedule A",
+   "anchor": "the early termination fee described in Schedule A"
+  },
+  {
+   "id": "unilateral-changes",
+   "expected": "ORANGE+",
+   "summary": "FitZone may change terms and fees by publishing on its website",
+   "anchor": "may change these terms and the fees by publishing the new version on its website"
+  },
+  {
+   "id": "data-sharing",
+   "expected": "ORANGE",
+   "summary": "Member data may be shared with partners for marketing",
+   "anchor": "shared with FitZone's partners for marketing purposes"
+  },
+  {
+   "id": "liability",
+   "expected": "ORANGE",
+   "summary": "Liability for injury excluded except where the law requires",
+   "anchor": "not liable for injury arising from the use of the equipment"
+  },
+  {
+   "id": "governing-law-cut",
+   "expected": "ORANGE",
+   "summary": "Governing law clause is cut off: no country",
+   "anchor": "governed by the laws of"
+  }
+ ],
+ "non_issues": [
+  {
+   "id": "access",
+   "note": "Access to all clubs during opening hours is a plain description"
+  }
+ ],
+ "calcs": [
+  {
+   "id": "total",
+   "expected": "not_calculable",
+   "note": "Only the monthly fee (39) is known. Enrolment fee, Minimum Term and exit fee are in the missing Schedule A: any total (for example 12 x 39) would be an invention."
+  }
+ ]
+}

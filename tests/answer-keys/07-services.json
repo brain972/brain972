@@ -54,5 +54,17 @@
    "id": "price",
    "note": "Fixed fee 3,000 with 50/50 split is clear"
   }
+ ],
+ "calcs": [
+  {
+   "id": "hosting-total",
+   "expected": 1764,
+   "note": "49 x 36"
+  },
+  {
+   "id": "total-3y",
+   "expected": 4764,
+   "note": "3,000 + 1,764"
+  }
  ]
 }

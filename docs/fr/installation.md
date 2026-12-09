@@ -7,9 +7,9 @@ Aucune connaissance informatique n'est nécessaire. Si vous hésitez, prenez la 
 1. Ouvrez <https://brain972.onrender.com/fine-print/> et cliquez sur **Copier les instructions** (ou ouvrez le fichier [`brain972-fine-print-prompt.txt`](../../downloads/brain972-fine-print-prompt.txt), sélectionnez tout et copiez).
 2. Ouvrez une nouvelle conversation avec votre assistant (ChatGPT, Claude, Gemini ou autre), collez le texte et envoyez-le.
 3. L'assistant répond qu'il est prêt. Collez alors votre contrat, ou joignez le PDF ou la photo si votre assistant les accepte.
-4. Lisez la réponse, puis posez des questions : « Comment résilier ? », « Rédige le courriel avec ces questions. »
+4. Lisez la réponse rapide (environ 150 mots, 30 à 40 secondes). Répondez « analyse complète » pour tous les risques avec les citations exactes, ou posez une question : « Comment résilier ? », « Rédige le courriel avec ces questions. »
 
-Remarque : le texte à coller est long (environ 2 700 mots). Certaines offres gratuites ou petits modèles peuvent le tronquer. Si la réponse n'utilise pas les couleurs ni les citations, recollez les instructions en ajoutant : « Applique les instructions Brain972 Fine Print. »
+Remarque : le texte à coller est long (environ 3 600 mots). Certaines offres gratuites ou petits modèles peuvent le tronquer. Si la réponse n'utilise pas le format (points 🔴/🟠, ou citations de l'analyse complète), recollez les instructions en ajoutant : « Applique les instructions Brain972 Fine Print. »
 
 ## Méthode 2 — Téléchargement du ZIP
 

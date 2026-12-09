@@ -68,5 +68,22 @@
    "id": "withdrawal",
    "note": "14-day withdrawal right is favourable"
   }
+ ],
+ "calcs": [
+  {
+   "id": "total-repaid",
+   "expected": 7236,
+   "note": "36 x (189 + 12) = 7,236 with the insurance added to each instalment (36 x 189 = 6,804 without it is also acceptable if stated)"
+  },
+  {
+   "id": "net-received",
+   "expected": 4650,
+   "note": "5,000 minus the 350 arrangement fee"
+  },
+  {
+   "id": "cost-of-credit",
+   "expected": 2236,
+   "note": "7,236 - 5,000 (2,586 if measured against the 4,650 actually received)"
+  }
  ]
 }

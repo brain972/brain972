@@ -44,5 +44,17 @@
    "id": "balance",
    "note": "Balance payable on delivery is normal"
   }
+ ],
+ "calcs": [
+  {
+   "id": "total-price",
+   "expected": 2039,
+   "note": "1,890 + 149 (probable; not written in the contract)"
+  },
+  {
+   "id": "deposit",
+   "expected": "756 or 815.60",
+   "note": "40% of 1,890 or of 2,039; the base is not specified"
+  }
  ]
 }
